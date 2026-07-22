@@ -1,0 +1,4 @@
+typing_extensions>=4.16.0
+keyboard>=0.13.5
+
+numpy==2.2.6
